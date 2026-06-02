@@ -28,6 +28,7 @@ while True:
 
     message = socket.recv_string()
 
+    # If message received is a string called quote then the server sends back a json quote from the array
     if message.lower() == 'quote':
         print("Received:", message)
 
